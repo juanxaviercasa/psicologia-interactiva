@@ -14,6 +14,16 @@ Configurar como secrets o variables protegidas en Cloudflare Pages:
 - `WHOP_CHECKOUT_URL`: URL de checkout de Whop.
 - `WHOP_WEBHOOK_SECRET`: secreto `ws_...` del webhook firmado.
 
+## Producto de Cortex
+
+Se creó en la empresa actual de Whop el producto visible **Cortex** con:
+
+- ID: `prod_kFFxhcUqSjnfB`
+- Plan mensual: US$9/mes
+- Plan anual: US$90/año
+
+Configura `WHOP_PRODUCT_ID=prod_kFFxhcUqSjnfB`. El producto anterior **Química Zenit** (`prod_gZx6NQoEHij7C`) se dejó intacto y no se usa para Cortex.
+
 ## URL OAuth
 
 Registrar exactamente:

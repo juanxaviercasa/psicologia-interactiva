@@ -15,7 +15,7 @@ function requireMatch(file, pattern, message) {
 requireMatch('CNAME', /^cortex\.sistemazenit\.com\s*$/m, 'CNAME no coincide con el dominio canónico.');
 requireMatch('index.html', /canonical" href="https:\/\/cortex\.sistemazenit\.com\//, 'falta canonical de portada.');
 requireMatch('index.html', /og:url" content="https:\/\/cortex\.sistemazenit\.com\//, 'falta og:url de portada.');
-requireMatch('index.html', /href="css\/landing\.css"/, 'la landing debe cargar su hoja de estilos externa.');
+requireMatch('index.html', /href="css\/landing\.css(?:\?[^"]*)?"/, 'la landing debe cargar su hoja de estilos externa.');
 requireMatch('index.html', /aria-labelledby="faq-title"/, 'el bloque de FAQ debe tener un nombre accesible.');
 requireMatch('index.html', /href="\/api\/checkout"/, 'la landing debe permitir acceder al checkout.');
 requireMatch('biblioteca.html', /<meta name="robots" content="noindex,follow">/, 'la biblioteca interna debe estar marcada como noindex.');
